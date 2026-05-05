@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Certificate Generator</title>
+    <!-- style | css  -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Intro Overlay -->
+    <div class="intro-overlay" id="introOverlay">
+        <div class="intro-card">
+            <h2>Welcome 👋</h2><br>
+            <div class="massage-container">
+                <p class="fe">This tool helps you to generate Certificate quickly.</p>
+                <h3 class="step">Steps</h2>
+                    <p>• Add client details <br>
+                        • Add Capacity & Type <br>
+                        • Preview & download PDF</p>
+            </div>
+            <button id="closeIntro">Got it</button>
+        </div>
+    </div>
+
+    <!-- preview & name of the web -->
+    <div class="nav-perview-container">
+        <span>
+            <h1>Certificate Generator</h1>
+            <p>Create professional Certificate Quickly</p>
+        </span>
+        <!-- add preview icon into btn  -->
+        <button class="preview-btn" onclick="goToPreview()">Preview</button>
+    </div>
+
+
+    <!-- main container of Invoice -->
+    <div class="main-container">
+
+        <!-- invoice details container -->
+        <div class="invoice-details-conrainer">
+            <h3>Certificate Details</h3>
+            <form>
+                <div class="invoice-no">
+                    <label>Certificate Number</label>
+                    <input type="text" class="certificatNo" name="invoice_no" placeholder="Certificate Number">
+                </div>
+                <div class="invoice-date">
+                    <label>Issue Date</label>
+                    <input type="date" class="issueDate">
+                </div>
+            </form>
+        </div>
+
+
+        <!-- user container -->
+        <div class="user-container">
+            <div class="user-sub-con">
+                <!-- client container -->
+                <div class="to-client-container">
+                    <h3>To (Client Details)</h3>
+                    <form>
+                        <label>Name</label>
+                        <input type="text" class="name" name="name" placeholder="Client name or company">
+                        <label>Address</label>
+                        <input type="text" class="address" placeholder="Address">
+                        <label>Select Your Order</label>
+                        <select name="order" class="name">
+                            <option value="Fire Extinguisher Refilled">Fire Extinguisher Refilled</option>
+                            <option value="New Fire Extinguisher Installation">New Fire Extinguisher Installation</option>
+                        </select>
+                        <div class="date-container">
+                            <div class="oDate-container">
+                                <label>Opening Date</label>
+                                <input type="date" class="oDate">
+                            </div>
+                            <div class="cDate-container">
+                                <label>Closeing Date</label>
+                                <input type="date" class="cDate">
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Invoice items -->
+        <div class="invoice-items-container">
+            <div class="top-part">
+                <h3>Certificate Items</h3>
+                <!-- add Add icon into btn -->
+                <button class="add-items">Add Items</button>
+            </div>
+            <!-- more items container -->
+            <div class="items-container">
+                <div class="item-field row">
+                    <label>Capacity</label>
+                    <input type="number" class="cap" placeholder="Capacity">
+                </div>
+                <div class="item-field row">
+                    <label>Quantity</label>
+                    <input type="number" class="qty" placeholder="Quantity">
+                </div>
+                <div>
+                    <label>Unit</label>
+                    <select name="unit">
+                        <option value="KG">KG</option>
+                        <option value="LTR">LTR</option>
+                    </select>
+                </div>
+                <div class="item-field row">
+                    <label>Type</label>
+                    <input type="text" class="type" placeholder="Type">
+                </div>
+                <div class="delete-items">X</div>
+            </div>
+        </div>
+        <button class="preview-btn" onclick="goToPreview()" style="margin-top: 10px; width: 100%; padding: 12px;">Preview</button>
+
+</body>
+<!-- logic | js -->
+<script src="js/script.js"></script>
+
+</html>
